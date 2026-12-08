@@ -18,8 +18,8 @@ Project ini dikembangkan sebagai bagian dari tugas mata kuliah Lab Sains Data de
 |---|---|---|
 | 1 | Mengumpulkan 50 permasalahan bisnis beserta data pendukung | Selesai |
 | 2 | Analisis kelayakan bisnis (solusi produk, kemauan membayar, pesaing, validasi pasar) | Selesai |
-| 3 | Membangun minimal 5 produk startup teknologi | Selesai (versi uji coba) |
-| 4 | Memasarkan 5 produk secara organik atau berbayar | Belum |
+| 3 | Membangun minimal 2 produk startup teknologi | Selesai (versi uji coba) |
+| 4 | Memasarkan 2 produk secara organik atau berbayar | Belum |
 | 5 | Menentukan 1 winning product berdasarkan return iklan tertinggi | Belum |
 
 ## 📁 Project Documentation
